@@ -43,6 +43,7 @@ const safeUser: publicUser = {
     id: user.id,
     name: user.name,
     email: user.email,
+    // password : user.password, //error
     age: user.age
 }
 
