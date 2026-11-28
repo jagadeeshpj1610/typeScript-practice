@@ -39,7 +39,7 @@ const logMessage = (message : string) :void => {
     console.log(message);
 }
 
-logMessage("hello i want to  go to tokyo mann"))
+logMessage("hello i want to  go to tokyo mann")
 
 //any - no type checking, can assign any type of value to it, can call any method on it, can access any property on it.
 //unknown - type checking is done, can assign any type of value to it, but cannot call any method on it, cannot access any property on it.

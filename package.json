@@ -18,7 +18,11 @@
   "homepage": "https://github.com/jagadeeshpj1610/typeScript-practice#readme",
   "description": "",
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^22.20.7",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }
