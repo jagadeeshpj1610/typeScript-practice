@@ -18,6 +18,7 @@
   "homepage": "https://github.com/jagadeeshpj1610/typeScript-practice#readme",
   "description": "",
   "devDependencies": {
+    "@types/node": "^22.20.7",
     "typescript": "^7.0.2"
   }
 }
